@@ -4,6 +4,7 @@
  * Paste the code below into the new created file, inserting the name of your module in the places where ``YourModule`` is
 
 ```
+<?php
 class YourModule_Loader{
     public static function setLoader(){
         spl_autoload_register('YourModule_Loader::MyModuleLoaderFunction');
