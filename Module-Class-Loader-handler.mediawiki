@@ -1,3 +1,7 @@
-1. Create a new class Loader for the module. This is:
-   1.1 Create a new folder named Loader under the Classes folder of module
-   1.2 Create a new php file under that folder named Loader.php
+* Create a new class Loader for the module. This is:
+** Create a new folder named Loader under the Classes folder of module
+** Create a new php file under that folder named Loader.php
+** Paste the code below into the new created file, inserting the name of your module in the highlighted places
+<shl>
+hello
+</shl>
